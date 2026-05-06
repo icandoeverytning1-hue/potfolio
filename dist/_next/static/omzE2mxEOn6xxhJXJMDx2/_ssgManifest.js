@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fillustrations\u002Ffolders\u002F[id]","\u002Flong-comics\u002F[id]","\u002Fpd-jobs\u002Ffolders\u002F[id]","\u002Fshort-comics\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
